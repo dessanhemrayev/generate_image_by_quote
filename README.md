@@ -104,9 +104,9 @@ Processing error: Image generation failed
 
 <!-- DAILY_IMAGE_START -->
 
-<pre>все вокруг судили, говорили, что ты не та, но с тобой я летал, все клевета</pre>
+<pre>5 слов, которые труднее всего произнести: 1. Синхрофазотрон. 2. Фенолфталеин. 3. Дихлордифенилтрихлорэтан. 4. Тетрагидроканнабинол. 5. Извини...</pre>
 
-Last updated (UTC): 2026-12-06
+Last updated (UTC): 2026-12-07
 <!-- DAILY_IMAGE_END -->
 
 ## Troubleshooting
