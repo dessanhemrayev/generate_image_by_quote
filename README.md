@@ -104,9 +104,9 @@ Processing error: Image generation failed
 
 <!-- DAILY_IMAGE_START -->
 
-<pre>Лет все больше Друзей все меньше.</pre>
+<pre>Духом я не проиграю никому.</pre>
 
-Last updated (UTC): 2026-12-20
+Last updated (UTC): 2026-12-21
 <!-- DAILY_IMAGE_END -->
 
 ## Troubleshooting
