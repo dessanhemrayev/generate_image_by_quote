@@ -104,9 +104,9 @@ Processing error: Image generation failed
 
 <!-- DAILY_IMAGE_START -->
 
-<pre>Духом я не проиграю никому.</pre>
+<pre>Y KOшек есть секретная кнопочка</pre>
 
-Last updated (UTC): 2026-12-21
+Last updated (UTC): 2026-12-22
 <!-- DAILY_IMAGE_END -->
 
 ## Troubleshooting
