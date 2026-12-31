@@ -104,9 +104,9 @@ Processing error: Image generation failed
 
 <!-- DAILY_IMAGE_START -->
 
-<pre>Люби- мать. Уважай- друзей. Говори спасибо - Богу.</pre>
+<pre>Над головой небо, Под ногами планета Земля.</pre>
 
-Last updated (UTC): 2026-12-30
+Last updated (UTC): 2026-12-31
 <!-- DAILY_IMAGE_END -->
 
 ## Troubleshooting
