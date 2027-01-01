@@ -104,9 +104,9 @@ Processing error: Image generation failed
 
 <!-- DAILY_IMAGE_START -->
 
-<pre>Над головой небо, Под ногами планета Земля.</pre>
+<pre>Больше всего сейчас я хочу уехать.</pre>
 
-Last updated (UTC): 2026-12-31
+Last updated (UTC): 2027-01-01
 <!-- DAILY_IMAGE_END -->
 
 ## Troubleshooting
